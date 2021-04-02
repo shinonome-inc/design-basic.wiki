@@ -16,7 +16,7 @@
 #### 今あるページを編集したい時
 1. [ページ一覧](https://github.com/shinonome-inc/design-basic/tree/master/content/blog)から対象のページを選択し、の右上のペンボタンをクリックする
 2. 上の例を崩さないように注意して、編集する
-3. 画像を使いたい場合は[assets](https://github.com/shinonome-inc/design-basic/tree/master/content/assets)の右上`Add file`から`Upload files`からアップロードし、緑色のボタン`Commit Changes`を押す(画像URLは`../../assets/画像ファイル名`で表示される)
+3. 画像を使いたい場合は[assets](https://github.com/shinonome-inc/design-basic/tree/master/content/assets)の右上`Add file`から`Upload files`からアップロードし、緑色のボタン`Commit Changes`を押す(画像URLは`./img/画像ファイル名`で表示される)
 4. 編集が完了したら、緑色のボタン`Commit Changes`を押す
 8. しばらくしたら[デザインコースのサイト](https://design-basic.netlify.app/)に反映される
 
