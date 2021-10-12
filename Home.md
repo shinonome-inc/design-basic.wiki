@@ -34,7 +34,7 @@
 5. 本文を書く
 6. 画像を使いたい場合は該当の章のimgフォルダを開き、の右上`Add file`から`Upload files`からアップロードし、緑色のボタン`Commit Changes`を押す(画像URLは`./img/画像ファイル名`で表示される)
 7. 完成したら、緑色のボタン`Commit Changes`を押す
-8. しばらくしたら[デザインコースのサイト](https://design-basic.netlify.app/)に反映される
+8. しばらく(数分~10分程度)したら[デザインコースのサイト](https://design-basic.netlify.app/)に反映される
 
 ## ターミナルでgatsbyを立ち上げて編集する方法
 
