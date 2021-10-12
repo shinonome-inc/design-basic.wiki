@@ -1,4 +1,9 @@
-# 教材編集の方法
+# デザインコース編集について
+ デザインコースの編集には２種類の方法があります。
+- githubから直接編集する方法
+- ターミナルでgatsbyを立ち上げて編集する方法
+
+ターミナルやgitを使ったことがない方は前者を選択してください。
 
 ## 文言編集の仕方
 
@@ -16,9 +21,10 @@
 #### 今あるページを編集したい時
 1. [ページ一覧](https://github.com/shinonome-inc/design-basic/tree/master/content/blog)から対象のページを選択し、の右上のペンボタンをクリックする
 2. 上の例を崩さないように注意して、編集する
-3. 画像を使いたい場合は該当の章のimgフォルダを開きの右上`Add file`から`Upload files`からアップロードし、緑色のボタン`Commit Changes`を押す(画像URLは`./img/画像ファイル名`で表示される)
-4. 編集が完了したら、緑色のボタン`Commit Changes`を押す
-8. しばらくしたら[デザインコースのサイト](https://design-basic.netlify.app/)に反映される
+3. 画像を使いたい場合は該当の章のimgフォルダを別タブで開き、右上の`Add file`、`Upload files`からアップロードし、緑色のボタン`Commit Changes`を押す(画像URLは`./img/画像ファイル名`で表示される)
+4. 編集が完了したら、Previewタブに切り替えて表示に問題がないか確認する
+5. 緑色のボタン`Commit Changes`を押す
+6. しばらく(数分~10分程度)したら[デザインコースのサイト](https://design-basic.netlify.app/)に反映される
 
 #### 新しくページを作成したい時
 1. [このページ](https://github.com/shinonome-inc/design-basic/blob/master/content/blog/figma/index.md)の右上のペンボタンをクリックし、中のコードを全てコピーする
