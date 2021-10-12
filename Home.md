@@ -5,8 +5,6 @@
 
 ターミナルやgitを使ったことがない方は前者を選択してください。
 
-## 文言編集の仕方
-
 ### 仕組み
 
 - [ページ一覧](https://github.com/shinonome-inc/design-basic/tree/master/content/blog)のフォルダの中身がそれぞれページの１個1個になっている
@@ -17,6 +15,8 @@
 - index -> 課題が表示される順番
 - date -> 西暦を入力
 - あとの部分は全て課題の本文として表示されます
+
+## githubから直接編集する方法
 
 #### 今あるページを編集したい時
 1. [ページ一覧](https://github.com/shinonome-inc/design-basic/tree/master/content/blog)から対象のページを選択し、の右上のペンボタンをクリックする
@@ -36,7 +36,7 @@
 7. 完成したら、緑色のボタン`Commit Changes`を押す
 8. しばらくしたら[デザインコースのサイト](https://design-basic.netlify.app/)に反映される
 
-## 開発環境で文言をいじりたい時(gitの知識があることが前提です)
+## ターミナルでgatsbyを立ち上げて編集する方法
 
 ### Githubからクローンする
 
